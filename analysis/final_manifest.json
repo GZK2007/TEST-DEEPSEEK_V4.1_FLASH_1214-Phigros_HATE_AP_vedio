@@ -1,0 +1,49 @@
+{
+  "generated": "2026-12-14 22:44:54",
+  "files": {
+    "output/hate_AT_handcam_2560x1440_30fps.mp4": {
+      "bytes": 238191289,
+      "sha256": "08f864e76e78dcc6286d7d486457e760bd2e7a4bfe4246ebc7dc833906e04edd"
+    },
+    "output/note_timeline.json": {
+      "bytes": 1103706,
+      "sha256": "3ec9483e883713f82dba7df93044d247cf2d5a144e6f573bf8edb4dda8a0ad8f"
+    },
+    "output/self_check_report.md": {
+      "bytes": 7847,
+      "sha256": "cae6013680eb5fd03d81fb4ef2ac385f4315f89da0daaabb32b6085a500c1dab"
+    },
+    "output/preview_contact_sheet.jpg": {
+      "bytes": 411686,
+      "sha256": "7958bda878e125fef9f4d4ac99b20f28a44f2cc613ff37edd41859bcff44b1df"
+    },
+    "output/final_video_info.txt": {
+      "bytes": 768,
+      "sha256": "c54e77b83143971705c4a26a6d77c3111334fa8e27dbfe6557053efda6ab6eb8"
+    },
+    "README.md": {
+      "bytes": 5589,
+      "sha256": "76a32ac2535af75414ed0e81e7aa8e47e904e6f16e22b9bd2c3a70922d6e1972"
+    },
+    "analysis/hand_animation.npz": {
+      "bytes": 510185,
+      "sha256": "d85624ccc7d4358e1b15e758eeb02f71c71742c8b0db100ef34bc300560dcb29"
+    },
+    "analysis/hand_animation_meta.json": {
+      "bytes": 2497,
+      "sha256": "f5f1cc2d6a27a7c69a05216fb74803fb7340e59c93ec08585e1e234e0c6c1e31"
+    },
+    "analysis/choreography.json": {
+      "bytes": 279853,
+      "sha256": "7bd0091c24edd7dd26c1d9cc4a1aa6ba1972b5cab5e86ea55e0e109a17d13782"
+    },
+    "analysis/verification_checks.json": {
+      "bytes": 1081,
+      "sha256": "ec029a40ca98b97b56aa1dbe4b3dc47d743d540ea45c3872cfb970e6ba11f360"
+    },
+    "analysis/timeline_checks.json": {
+      "bytes": 376,
+      "sha256": "baa06be064a993a52db985b0a34cb3172e41f93512491e5f4f07ed21bc222365"
+    }
+  }
+}

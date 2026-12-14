@@ -1,0 +1,15 @@
+{
+  "width": 2560,
+  "height": 1440,
+  "fps": 30,
+  "frames": 5250,
+  "duration": 175.0,
+  "audio": "E:\\TEST_DS_FLASH1214\\analysis\\source_audio.wav",
+  "source": "E:\\TEST_DS_FLASH1214\\source\\[Phigros谱面演示] ハテ  AT.mp4",
+  "output": "E:\\TEST_DS_FLASH1214\\output\\hate_AT_handcam_2560x1440_30fps.mp4",
+  "chunks": 6,
+  "crf": 17,
+  "preset": "fast",
+  "generated": "2026-12-14 22:42:56",
+  "note": "final video is 6 parallel chunks concatenated losslessly; audio muxed from source_audio.wav"
+}

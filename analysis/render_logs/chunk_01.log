@@ -1,0 +1,13 @@
+building static background ...
+  done in 2.0s
+building hand sprites ...
+  done in 14.6s
+source frames 5250 fps 30.00001071428954
+ffmpeg: E:\TEST_DS_FLASH1214\tools\ffmpeg.exe -y -hide_banner -loglevel error -f rawvideo -pix_fmt bgr24 -s 2560x1440 -r 30 -i - -map 0:v:0 -c:v libx264 -preset fast -crf 17 -pix_fmt yuv420p -movflags +faststart E:\TEST_DS_FLASH1214\output\chunks\chunk_01.mp4
+frame 875/1750  (2560x1440)  0.0 fps
+frame 1025/1750  (2560x1440)  2.8 fps
+frame 1175/1750  (2560x1440)  3.1 fps
+frame 1325/1750  (2560x1440)  3.1 fps
+frame 1475/1750  (2560x1440)  3.7 fps
+frame 1625/1750  (2560x1440)  3.2 fps
+wrote E:\TEST_DS_FLASH1214\output\chunks\chunk_01.mp4 frames 875 total 288.8s

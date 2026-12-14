@@ -1,0 +1,17 @@
+{
+  "notes_total": 1397,
+  "unique_ids": 1397,
+  "type_counts": {
+    "Tap": 1016,
+    "Drag": 234,
+    "Hold": 109,
+    "Flick": 38
+  },
+  "first_judge_frame": 163,
+  "first_judge_time_s": 5.43333,
+  "last_judge_frame": 5128,
+  "last_judge_time_s": 170.93333,
+  "notes_with_overrides": 85,
+  "notes_with_hit_inside_active_noise": 4,
+  "max_path_frames": 197
+}

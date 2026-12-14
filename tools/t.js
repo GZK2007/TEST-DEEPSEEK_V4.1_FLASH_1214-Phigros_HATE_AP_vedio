@@ -1,0 +1,1 @@
+﻿const fs=require("fs"); console.log("read"); const s=fs.readFileSync("analysis/block_areas.json","utf8"); console.log("len",s.length); const b=JSON.parse(s).blockAreaList; console.log("parsed",b.length);

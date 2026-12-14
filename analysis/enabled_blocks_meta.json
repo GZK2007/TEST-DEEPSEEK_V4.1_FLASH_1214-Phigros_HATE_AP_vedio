@@ -1,0 +1,1 @@
+{"fps":30,"frames":5250,"W":1440,"H":1080,"recordBytes":24,"format":"count u32; per record 5xfloat32 (x,y,w,h,rot) + u8 sub + pad3"}

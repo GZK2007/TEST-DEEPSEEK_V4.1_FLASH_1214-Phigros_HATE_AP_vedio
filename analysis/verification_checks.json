@@ -1,0 +1,47 @@
+{
+  "notes": 1397,
+  "assignments": 1397,
+  "frames": 5250,
+  "fps": 30,
+  "duration_s": 175.0,
+  "unique_assigned_ids": 1397,
+  "missing_assignments": [],
+  "invalid_fingers": [],
+  "finger_occupancy_collisions": 0,
+  "contact_frames_checked": 3593,
+  "contact_flag_or_note_errors": [],
+  "max_contact_position_error_px": 6.5e-05,
+  "max_timing_error_frames": 0,
+  "finger_counts": {
+    "0": 179,
+    "1": 214,
+    "2": 118,
+    "3": 225,
+    "4": 97,
+    "5": 72,
+    "6": 173,
+    "7": 107,
+    "8": 144,
+    "9": 68
+  },
+  "palm_max_active_violation_px": 0.0,
+  "n_palm_active_violations": 0,
+  "max_tip_step_px_per_frame": 129.69,
+  "n_tip_steps_over_100px": 35,
+  "noise_stats_from_build": {
+    "contact_union": 4,
+    "contact_xor": 4,
+    "noncontact_union": 6957,
+    "noncontact_xor": 6753,
+    "noncontact_overlap_frames": 2117,
+    "contact_types": {
+      "1": 0,
+      "2": 0,
+      "3": 4,
+      "4": 0
+    },
+    "hit_union": 4,
+    "hit_xor": 4
+  },
+  "source_video": "source\\[Phigros谱面演示] ハテ  AT.mp4"
+}

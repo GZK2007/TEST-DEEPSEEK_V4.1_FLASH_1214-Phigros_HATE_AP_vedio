@@ -1,0 +1,24 @@
+﻿const fs=require('fs');
+const wasm=fs.readFileSync('analysis/coo.wasm');
+const phc=fs.readFileSync('analysis/hate_AT.phc');
+(async()=>{
+  const imports={env:{coo_random:()=>0,coo_has:()=>0,coo_file:()=>0}};
+  const {instance}=await WebAssembly.instantiate(wasm,imports);
+  const s=instance.exports;
+  let mem=new Uint8Array(s.memory.buffer);
+  const u=()=>{if(mem.buffer!==s.memory.buffer) mem=new Uint8Array(s.memory.buffer); return mem;};
+  const v=(i)=>{const p=s.coo_out(i)>>>0, n=s.coo_len(i)>>>0; return u().slice(p,p+n);};
+  s.coo_reset();
+  const ptr=s.coo_alloc(phc.length)>>>0; u().set(phc,ptr);
+  const rc=s.coo_phc_decode(ptr,phc.length);
+  console.log('decode rc',rc);
+  const b0=v(0), b1=v(1), b2=v(2), b3=v(3);
+  console.log('out sizes',b0.length,b1.length,b2.length,b3.length);
+  const t=new Float64Array(b0.buffer,b0.byteOffset,b0.length/8);
+  console.log('t length',t.length,'first 12',Array.from(t.slice(0,12)));
+  console.log('output3 first',Buffer.from(b3.slice(0,300)).toString('utf8'));
+  fs.writeFileSync('analysis/phc_out0.bin',b0);
+  fs.writeFileSync('analysis/phc_out1.bin',b1);
+  fs.writeFileSync('analysis/phc_out2.bin',b2);
+  fs.writeFileSync('analysis/phc_out3.bin',b3);
+})();
