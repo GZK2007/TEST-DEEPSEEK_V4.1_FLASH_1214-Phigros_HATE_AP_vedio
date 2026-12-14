@@ -1,0 +1,5 @@
+﻿t=open('analysis/coo-DagoS_SB.js',encoding='utf-8').read()
+i=t.find('function S')
+print(t[i:i+6500])
+print('--- exports ---')
+print(t[-1500:])
